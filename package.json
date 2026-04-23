@@ -1,0 +1,9 @@
+{
+  "name": "qilu-culture-decryption",
+  "version": "1.0.0",
+  "description": "齐鲁文化解密计划 - 旅游商品创意与展示设计课程教学平台",
+  "private": true,
+  "dependencies": {
+    "@upstash/redis": "^1.34.3"
+  }
+}
